@@ -1,0 +1,27 @@
+- DebiOS Install.bat – Instalation file  
+- bat – Startup file  
+- /boot/ - Directory with files for proper booting and shutdown  
+  - debi – File for startup boot  
+  - debi – File for the reload of the system  
+  - debi – File for the proper shutdown procedure  
+- /core/ - Directory with core apps  
+  - exe – Batch extension for downloading files  
+  - debiapp – Calculator app  
+  - debiapp – Notepad app  
+  - debiapp – The snake game  
+  - debiapp – The SystemInfo app  
+- /system/ - Directory, where the system and basic features are stored  
+  - exe – Batch extension  
+  - exe – Batch extension for downloading files  
+  - bat – Is there only until installation is finished, it&#39;s the same as DebiOS.bat  
+  - debi – Deprecated app interface  
+  - debi – System kernel  
+- /data/ - Directory, where user data is stored  
+  - /info/ - Directory with basic info about system  
+    - debidat – The version of kernel (e.g. DebiOS One 2021)  
+    - debidat – The title of version of current DebiOS Installation (e.g. DebiOS O11.10.20)  
+    - debidat – The version of current DebiOS Installation (e.g. 11.10.21-dev)  
+  - debidat – User color of DebiOS UI  
+  - debidat – DebiOS Username  
+- /user/ - User created and stored files (text files from notepad, custom apps…)  
+- /LOG/ - System log  
