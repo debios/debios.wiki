@@ -1,0 +1,3 @@
+Because I thought it was cool when I was 10, and I haven't stopped since. It's still kinda fun, just this little project I do when I can think about and solve problems, try new things etc.  
+  
+This is also the reason why there are so long pauses between updates. It's just my small personal project that I chose to share with world. I have many of real life stuff going on like everybody does, and this is not my priority at all. But when I'm in the mood, I work on this, just for the fun and the good feeling of accomplishing something :)  
